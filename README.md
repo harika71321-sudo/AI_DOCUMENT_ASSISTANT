@@ -70,15 +70,7 @@ Keep your API key private. Never upload your ".env" file.
 streamlit run app.py
 
 📸 Screenshots
-
-Add screenshots of your working application here.
-
-🔮 Future Improvements
-
-- Support additional document formats.
-- Improve answer accuracy.
-- Add document summarization.
-- Support multiple document uploads.
+![AI Document Assistant](screenshots/home.png)
 
 👩‍💻 Author
 
