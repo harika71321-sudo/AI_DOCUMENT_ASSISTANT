@@ -72,6 +72,9 @@ streamlit run app.py
 📸 Screenshots
 ![AI Document Assistant](screenshots/home.png)
 
+## Live Demo
+[click here to try AI Document Assistant](https://aidocumentassistant-fmx8bvqyi4j5ahk4dekq9c.streamlit.app/)
+
 👩‍💻 Author
 
 N Harika
